@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/logo_pink_rabbit"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/logo_pink_rabbit"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PinkRabbit">
+        <activity
+            android:name=".UbahProfilActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ProductDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SearchActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ProfilActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FavoritActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ReviewsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HomeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ResetPasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VerifyCodeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ForgotPasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityOtp"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityDaftar"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityLogin"
+            android:exported="false" /> <!-- Activity ini HANYA bisa dipanggil dari dalam aplikasi -->
+        <activity
+            android:name=".ActivityWelcome"
+            android:exported="false" /> <!-- Activity ini adalah titik masuk utama aplikasi (LAUNCHER) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

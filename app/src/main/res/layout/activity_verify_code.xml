@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="32dp"
+    tools:context=".VerifyCodeActivity">
+
+    <!-- Judul -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="60dp"
+        android:fontFamily="sans-serif-black"
+        android:text="Verifikasi Kode"
+        android:textColor="@android:color/black"
+        android:textSize="34sp" />
+
+    <!-- Subjudul -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Kami telah mengirimkan kode verifikasi ke contact@contoh.com, masukkan kode 6 digit yang tertera di email"
+        android:textColor="@android:color/black"
+        android:textSize="16sp" />
+
+    <!-- Input OTP/Kode Verifikasi -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <EditText android:id="@+id/verify_1" style="@style/OtpEditTextStyle" android:hint="0" />
+        <EditText android:id="@+id/verify_2" style="@style/OtpEditTextStyle" android:hint="0" />
+        <EditText android:id="@+id/verify_3" style="@style/OtpEditTextStyle" android:hint="0" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="4dp"
+            android:text="-"
+            android:textColor="@android:color/black"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <EditText android:id="@+id/verify_4" style="@style/OtpEditTextStyle" android:hint="0" />
+        <EditText android:id="@+id/verify_5" style="@style/OtpEditTextStyle" android:hint="0" />
+        <EditText android:id="@+id/verify_6" style="@style/OtpEditTextStyle" android:hint="0" />
+
+    </LinearLayout>
+
+    <!-- Tombol Verifikasi -->
+    <Button
+        android:id="@+id/btn_verifikasi"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="48dp"
+        android:backgroundTint="#FB017F"
+        android:text="Verifikasi"
+        android:textAllCaps="false"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        app:cornerRadius="16dp" />
+
+</LinearLayout>

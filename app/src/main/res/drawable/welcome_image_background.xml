@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- LAPISAN 1: Garis Tepi (di paling bawah) -->
+    <!-- Kita geser sedikit ke kiri dan ke bawah dari pusat -->
+    <item
+        android:left="0dp"
+        android:right="15dp"
+        android:top="15dp"
+        android:bottom="0dp">
+        <shape android:shape="oval">
+            <solid android:color="@android:color/transparent" />
+            <stroke
+                android:width="1dp"
+                android:color="#FFC1E0" />
+        </shape>
+    </item>
+
+    <!-- LAPISAN 2: Latar Belakang Pink Solid (di atasnya) -->
+    <!-- Diberi margin agar sedikit lebih kecil dari garis tepi -->
+    <item
+        android:left="10dp"
+        android:right="10dp"
+        android:top="10dp"
+        android:bottom="10dp">
+        <shape android:shape="oval">
+            <solid android:color="#FDBEE0" />
+        </shape>
+    </item>
+
+</layer-list>
